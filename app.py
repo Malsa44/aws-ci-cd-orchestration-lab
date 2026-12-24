@@ -9,7 +9,7 @@ def lambda_handler(event, context):
 
     return {
         "statusCode": 200,
-        "body": "AWS CI/CD Lambda deployment successful!"
+        "body": "AWS CI/CD Lambda deployment successful aite velli!"
     }
 
 
